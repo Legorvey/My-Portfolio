@@ -24,6 +24,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   experimental: {
+    agentUpgrade: "security",
     optimizePackageImports: ["lucide-react", "@base-ui/react"],
   },
   images: {

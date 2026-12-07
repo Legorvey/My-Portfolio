@@ -79,7 +79,7 @@ Moving away from generic SaaS dashboard tropes, glassmorphism, and neon glows, t
 ## System Architecture & Tech Stack
 
 ### Core Framework & Runtime
-- **Framework:** [Next.js](https://nextjs.org/) `16.4.3` (App Router, Server Components by default)
+- **Framework:** [Next.js](https://nextjs.org/) `16.5.0` (App Router, Server Components by default)
 - **Runtime:** [Node.js](https://nodejs.org/) `>= 22` / [React](https://react.dev/) `19.3.0`
 - **Language:** [TypeScript](https://www.typescriptlang.org/) `5.x` (Strict mode, no `any`, strict null checks)
 
@@ -105,7 +105,7 @@ Moving away from generic SaaS dashboard tropes, glassmorphism, and neon glows, t
 
 ### Tooling, Testing & Infrastructure
 - **Test Runner:** [Vitest](https://vitest.dev/) `5.0.5` (52 unit tests covering schemas, security, weather, and lockdown mechanics)
-- **Linter:** [ESLint](https://eslint.org/) `9.x` with `eslint-config-next` `16.4.3`
+- **Linter:** [ESLint](https://eslint.org/) `9.x` with `eslint-config-next` `16.5.0`
 - **Hosting & CDN:** [Vercel](https://vercel.com/) Edge Network with automated Next.js cache tagging
 
 ---
